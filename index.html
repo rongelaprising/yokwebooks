@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download YokweBooks</title>
+<meta name="description" content="Bookkeeping for small non-profits, families and small businesses. A free Windows program that keeps your books on your own computer.">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f6f7,#141415);--panel:light-dark(#fff,#1c1c1e);--side:light-dark(#e6e6e9,#1f1f22);--ink:light-dark(#18181b,#ececee);--muted:light-dark(#5c5c64,#a5a5ad);--line:light-dark(#d2d2d6,#3c3c41);--blue:light-dark(#2f6fd6,#7aa7f0)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+a{color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.w{max-width:1120px;margin:auto;padding:0 max(20px,4vw)}
+header{background:var(--side)}
+.name{display:flex;align-items:center;gap:10px;font-weight:650;padding:20px 0;margin:0}
+.name img{width:28px;height:28px;border-radius:6px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.08;letter-spacing:-.02em;margin:28px 0 14px;max-width:18ch}
+h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 16px}
+.lead{max-width:56ch;margin:0 0 24px}
+.get{display:inline-flex;align-items:center;min-height:54px;padding:12px 26px;border-radius:8px;background:var(--ink);color:var(--bg);font-weight:650;font-size:18px;text-decoration:none}
+.get:hover{opacity:.88}
+.small{font-size:15px;color:var(--muted);margin:12px 0 0;max-width:62ch}
+#other{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:0 0 18px;max-width:58ch}
+figure{margin:36px 0 0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0}
+section{padding:52px 0 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:40px 56px}
+ul,ol{margin:0;padding-left:1.3em}li{margin:0 0 10px;padding-left:4px}
+code{font-size:14px;overflow-wrap:anywhere}
+footer{margin-top:56px;padding:24px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<header><div class="w">
+<p class="name"><img src="icon.png" alt="">YokweBooks</p>
+<h1>Keep your books on your own computer</h1>
+<p class="lead">Track donations, grants, bills and spending, then save a report for your board. It’s free, works without the internet and needs no account.</p>
+<p id="other" hidden>YokweBooks is a Windows program, so it won’t open on this device. Come back to this page on a Windows computer to install it.</p>
+<a class="get" id="get" href="https://github.com/rongelaprising/yokwebooks/releases/download/v1.2.0/YokweBooks-Setup-1.2.0.exe">Download for Windows</a>
+<p class="small" id="ver">Version 1.2.0, 122 MB. For Windows 10 or 11, 64-bit. There is no Mac or phone version. The figures in the picture are made up.</p>
+<figure><img src="app.png" width="1860" height="1200" alt="The YokweBooks home screen with a made-up food pantry’s balances and recent activity"></figure>
+</div></header>
+<main class="w">
+<section class="two">
+<div><h2>Install it</h2>
+<ol>
+<li>Select <strong>Download for Windows</strong> and open the file when it finishes.</li>
+<li>Windows may say “Windows protected your PC”. That’s because the installer has no paid publisher certificate. If someone you trust sent you to this page, select <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+<li>Start new books, bring in files from QuickBooks, or restore a backup.</li>
+</ol></div>
+<div><h2>What it does</h2>
+<ul>
+<li>Records donations, grants and restricted funds</li>
+<li>Tracks invoices, bills and expenses</li>
+<li>Reads bank, Excel and QuickBooks export files</li>
+<li>Makes board reports, donation receipts and yearly giving statements as PDFs</li>
+</ul></div>
+</section>
+<section class="two">
+<div><h2>Your books stay with you</h2>
+<p>Each person who installs YokweBooks has their own separate books, saved in their Documents folder. Nothing is sent to the people who made it. If your Documents folder syncs to OneDrive, the books sync there too.</p>
+<p>The file isn’t locked with a password, so use a password on your Windows account.</p></div>
+<div><h2>Keep a second copy</h2>
+<p>YokweBooks makes a backup on every day you change something. Those sit on the same computer, so download a backup every week or so and keep it on a USB drive or in a cloud folder.</p>
+<p>To update later, install the new version over the old one. Your books stay where they are.</p></div>
+</section>
+</main>
+<footer><div class="w">To check that your download is complete and unchanged, compare its SHA-256 code with this one:<br><code>adf43040d830eca5aa199b73124258fb72e0a5e14b7f431b9a3ff5ce71f12e98</code></div></footer>
+<script>
+if(!/Windows NT/.test(navigator.userAgent)){document.getElementById('other').hidden=false}
+</script>
+</body>
+</html>
